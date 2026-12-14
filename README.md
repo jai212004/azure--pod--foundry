@@ -2,7 +2,8 @@
 
 A pod in an AKS cluster (India South Central) calls an Azure AI Foundry Whisper model (UAE North) over a **private endpoint**. Foundry's public access is disabled, so it can only be reached from inside the cluster's network.
 
-![Architecture](docs/aks-foundry-private-link.png)
+<img width="1425" height="907" alt="aks-foundry-private-link" src="https://github.com/user-attachments/assets/3a2195d8-131b-4531-b67b-f35b22405de4" />
+
 
 ## Resources
 
@@ -33,7 +34,6 @@ Same key, same request, from two places:
 | Cloud Shell (outside the VNet) | `403` "Public access is disabled. Please configure private endpoint." |
 | A pod in AKS (inside the VNet) | `200` and the list of models |
 
-Step-by-step commands: [docs/test-commands.md](docs/test-commands.md)
 
 ## What I learned
 
