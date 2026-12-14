@@ -4,6 +4,8 @@ A pod in an AKS cluster (India South Central) calls an Azure AI Foundry Whisper 
 
 <img width="1425" height="907" alt="aks-foundry-private-link" src="https://github.com/user-attachments/assets/3a2195d8-131b-4531-b67b-f35b22405de4" />
 
+# for step by step commands :- 
+[test-commands](test-commands.md)
 
 ## Resources
 
